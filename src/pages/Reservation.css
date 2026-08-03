@@ -1,0 +1,115 @@
+.reservation-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: start;
+}
+
+.reservation-info {
+  padding: 40px;
+  background: var(--color-white);
+  border-radius: 20px;
+  box-shadow: var(--shadow-soft);
+}
+
+.reservation-info h2 {
+  font-size: 2.5rem;
+  color: var(--color-gold);
+  border-bottom: 2px solid var(--color-cream);
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.hours-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.hours-list li {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 500;
+  border-bottom: 1px dashed #ccc;
+  padding-bottom: 5px;
+}
+
+.mt-4 {
+  margin-top: 2rem;
+}
+
+.reservation-form-container {
+  padding: 40px;
+  border-radius: 20px;
+}
+
+.reservation-form-container h2 {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.reservation-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+}
+
+.half {
+  flex: 1;
+}
+
+.form-group label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--color-black);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-family: var(--font-primary);
+  font-size: 1rem;
+  background-color: var(--color-white);
+  color: var(--color-black);
+  transition: border-color var(--transition-fast);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--color-orange);
+}
+
+.submit-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 15px;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 900px) {
+  .reservation-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .form-row {
+    flex-direction: column;
+  }
+}
